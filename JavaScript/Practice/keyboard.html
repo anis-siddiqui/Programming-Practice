@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        html,body{
+            width: 100%;
+            height: 100%;
+        }
+        #Main{
+            width: 100%;
+            height: 100%;
+            background-color: #555;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        h1{
+            color: #222;
+            font-size: 12rem;
+            font-weight: 800;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            user-select: none;
+        }
+    </style>
+</head>
+<body>
+    <div id="Main">
+        <h1 id="text">H</h1>
+    </div>
+    <script>
+        let text = document.querySelector("#text")
+        window.addEventListener("keydown", function(dets){
+            if(dets.key===" "){
+                text.innerHTML = "SPC"
+            }else{
+                text.innerHTML = dets.key
+            }
+        })
+    </script>
+</body>
+</html>
