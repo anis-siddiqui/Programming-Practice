@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+        html{
+            background-color: #555;
+        }
+
+        input{
+            margin: 40px 0px 0px 10px;
+            padding: 15px;
+            background-color: #222;
+            font-size: 40px;
+            color:rgb(231, 229, 186);
+        }
+    </style>
+</head>
+<body>
+    <input type="text" placeholder="Enter something">
+
+    <script>
+        let input = document.querySelector("input")
+        input.addEventListener("input", function(dets){
+            console.log(input.value.length)
+        })
+    </script>
+</body>
+</html>

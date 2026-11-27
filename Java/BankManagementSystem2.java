@@ -8,8 +8,10 @@ public class BankManagementSystem2{
 
         try{
             ObjectInputStream in = new ObjectInputStream( new FileInputStream("bank.dat"));
-            account = (ArrayList<Account>) in.readObject();
-            if(!account.isEmpty()){
+            @SuppressWarnings("unchecked")
+                ArrayList<Account> temp = (ArrayList<Account>) in.readObject();
+                account = temp;
+                if(!account.isEmpty()){
                 Account.ac = account.get(account.size()-1).accountNo;
 }
             in.close();
